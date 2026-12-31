@@ -1,0 +1,4 @@
+interface:
+  display_name: "多对话总控"
+  short_description: "由主对话分配任务，独立对话执行，总控复核证据后再推进下一组"
+  default_prompt: "用 $thread-coordinator 将当前对话设为总控，先给出任务分组和验收标准，等我确认后逐组新建独立执行对话，每组经我回报并复核通过后再开下一组。"
